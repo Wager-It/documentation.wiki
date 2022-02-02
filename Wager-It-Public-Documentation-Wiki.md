@@ -4,4 +4,4 @@ This wiki is intended to be used as a resource for collating useful information 
 
 ## Contents
 
-- [[Link Text|Benchmarking]]
+- [[Benchmarking|Benchmarking]]
