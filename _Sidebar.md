@@ -1,3 +1,3 @@
-[Benchmarking|Becnhmarking]]
+[[Benchmarking|Becnhmarking]]
 
 - [[Wagerr|Wagerr]]
