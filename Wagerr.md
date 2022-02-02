@@ -2,6 +2,10 @@
 
 [https://wagerr.com/](https://wagerr.com/)
 
+## Whitepaper
+
+[https://wagerr.com/assets/wagerr_whitepaper_v1.pdf](https://wagerr.com/assets/wagerr_whitepaper_v1.pdf)
+
 ## Background
 
 * There was an ICO, which has now dropped.  
@@ -12,3 +16,6 @@
 
 ## Proposition
 
+Mainly a sportsbetting site based on the blockchain, but does allow peer to peer betting.
+
+[[/images/wagerr-features.png|Wagerr Features]]
