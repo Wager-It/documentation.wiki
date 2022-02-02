@@ -19,3 +19,17 @@
 Mainly a sportsbetting site based on the blockchain, but does allow peer to peer betting.
 
 [[/images/wagerr-features.png|Wagerr Features]]
+
+## Of interest
+
+The peer to peer betting element.
+
+[[/images/wagerr/peer-to-peer.png|Peer to Peer]]
+[[/images/wagerr/tech-head-to-head.png|Head to Head Tech]]
+[[/images/wagerr/flow-1.png|Flow 1]]
+[[/images/wagerr/flow-2.png|Flow 2]]
+
+## Takeaways
+
+- Tied too closely to the ICO
+- Has peer-to-peer betting but not as focus
