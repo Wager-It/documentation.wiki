@@ -1,4 +1,4 @@
-#### [[Home|Home]]
-#### [[Benchmarking|Benchmarking]]
+### [[Home|Home]]
+### [[Benchmarking|Benchmarking]]
 
 - [[Wagerr|Wagerr]]
